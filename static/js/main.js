@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
         e.preventDefault();
 
         const formData = new FormData(enquiryForm);
-        formData.append("access_key", "70d194a8-8262-49c9-9183-b47402ddf74c");
+        formData.append("access_key", "c6c6db42-4c48-4531-929d-33fec6a76374");
 
         const originalText = submitBtn.textContent;
 
